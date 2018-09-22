@@ -1,5 +1,8 @@
 **Press Release**
 ----
+*BookLib* is an online book library management system. It helps user to lend, return, search and comment in a large collection of books.
+
+"BookLib is the best book manage in my life", said Jeffrey, a 18-year-old teenager student, "I've spent more time reading books instead of worrying about how to manage them ever since".
 
 
 **FAQ**
