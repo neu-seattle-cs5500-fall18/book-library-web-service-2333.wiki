@@ -7,5 +7,5 @@ Welcome to the book-library-web-service-2333 wiki!
 
 ## Team Members
 * Can Jiang: [jiang.ca@husky.neu.edu](jiang.ca@husky.neu.edu)
-* Shujian Wen: 
+* Shujian Wen: [wen.sh@husky.neu.edu](wen.sh@husky.neu.edu)
 * Liang Zhang: [zhang.liang1@husky.neu.edu](zhang.liang1@husky.neu.edu)
