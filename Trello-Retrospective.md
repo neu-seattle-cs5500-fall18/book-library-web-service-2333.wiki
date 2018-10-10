@@ -13,22 +13,28 @@
   - start writing documentation
 
 **## 2 things that went well this sprint**
+
 We finished the Initial Design Doc and PR/FAQ section of our team github repo wiki page.
 
 **## 2 things that did not go well this sprint **
+
 Both Initial Design Doc and PR/FAQ section were primitive and we didn’t communicate very well since there was team member change in our team.
 
 **## 1 or more thing you will improve this sprint**
+
 We will build a skeleton web service and deploy it.
 
 
 
 # Week 2: 9/29 - 10/7
 **## 2 things that went well this sprint**
+
 We built a skeleton web service and deploy it.
 
 **## 2 things that did not go well this sprint **
+
 The web service is just a service, it doesn’t have any feature yet.
 
 **## 1 or more thing you will improve this sprint**
+
 We will do some front end for the website
