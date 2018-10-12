@@ -1,1 +1,28 @@
-test
+# Book
+- id (int, unique)
+- name (String)
+- author (String)
+- publish_year (String)
+- rent_info (User, None if not rent)
+
+# User
+- id (int, unique)
+- username (String)
+- books (Set<Book>)
+
+# Library
+
+- url: `\books`
+  - GET: check all books in the library
+  - POST: create a new book into the library
+
+- url: `\books\book_id`
+  - GET: check the book's information
+  - PUT: modify the book's information
+  - DELETE: delete the book from the library
+
+# Rent and Return
+
+- url: `books\book_id\user_id`
+  - POST: rent a book
+  - DELETE: return a book
