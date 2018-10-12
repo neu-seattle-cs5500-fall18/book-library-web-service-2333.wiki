@@ -39,3 +39,7 @@ The web service is just a service, it doesn’t have any feature yet.
 ## 1 or more thing you will improve this sprint
 
 We will do some front end for the website
+
+# Week 2: 10/8 - 10/15
+
+Create API documentation, add basic method to the application, use hard-coded data first instead of db
