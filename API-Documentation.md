@@ -8,7 +8,7 @@
 # User
 - id (int, unique)
 - username (String)
-- books (Set<Book>)
+- books (Set\<Book\>)
 
 # Library
 
