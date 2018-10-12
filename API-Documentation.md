@@ -26,3 +26,11 @@
 - url: `books\book_id\user_id`
   - POST: rent a book
   - DELETE: return a book
+
+# Search
+
+| function | Method | url |
+|:--------:|:------:|:---:|
+|find all books for an author| GET | `books?author={author}` |
+|find all books a user rent| GET | `books?user={user}` |
+|find all books containing a search word| GET | `books?word={word}` |
