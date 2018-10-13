@@ -15,17 +15,17 @@
 
 ## 2 things that went well this sprint
 
-We finished the Initial Design Doc of our team github repo wiki page.
-We finished the PR/FAQ section  of our team github repo wiki page.
+   -  We finished the Initial Design Doc of our team github repo wiki page.
+   -  We finished the PR/FAQ section  of our team github repo wiki page.
 
 ## 2 things that did not go well this sprint
 
-Both Initial Design Doc and PR/FAQ section were primitive.
-We didn’t communicate very well since there was team member change in our team.
+  -   Both Initial Design Doc and PR/FAQ section were primitive.
+  -   We didn’t communicate very well since there was team member change in our team.
 
 ## 1 or more thing you will improve this sprint
 
-We will build a skeleton web service and deploy it.
+  -  We will build a skeleton web service and deploy it.
 
 
 
