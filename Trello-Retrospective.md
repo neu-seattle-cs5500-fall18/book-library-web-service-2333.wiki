@@ -48,4 +48,28 @@ One of the team members who does not know python will study about it.
 
 # Week 3: 10/8 - 10/15
 
-Create API documentation, add basic method to the application, use hard-coded data first instead of db
+- Coding (Liang)
+  - add basic method to the application based on the API documentation (Library, Rent and Return)
+  - use hard-coded data first instead of database
+
+- finish wiki page
+  - API documentation draft (Shujian)
+  - finish regular Trello Retrospective for this week (Can)
+
+- Plan for week 4
+  - Use db to replace hard-coded data
+  - add API method to achieve book searching
+
+## 2 things that went well this sprint
+
+   -  We finished the API documentation of our team github repo wiki page (may modify based on user needs in the future).
+   -  We finished the basic implementation based on the above API documentation.
+
+## 2 things that did not go well this sprint
+
+  - API design is simple for now, may add more functions in the future
+  - Lack of regular communication for team members. Writing API documentation and code implementation at the same time. Should design first then implement.
+
+## 1 or more thing you will improve this sprint
+
+  -  Add more functions in the future as needed.
