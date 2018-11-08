@@ -1,3 +1,13 @@
+## Links to all weeks
+
+- [Week 1](#week-1-921---927)
+- [Week 2](#week-2-928---104)
+- [Week 3](#week-3-105---1011)
+- [Week 4](#week-4-1012---1018)
+- [Week 5](#week-5-1019---1025)
+- [Week 6](#week-6-1026---111)
+- [Week 7](#week-7-112---118)
+
 ## Week 1: 9/21 - 9/27
 
 - finish wiki page:
