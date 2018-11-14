@@ -1,12 +1,3 @@
-Design – outline the approach to the problem, show how the project is composed
-Testing – how have you tested / demonstrated that this project solves the problem 
-Reflection – evaluate the project and identify where its strengths / weaknesses lie 
-
-What functionality does it provide?	
-What problem are you solving?
-Why does this software exist? 
-What other, similar software is out there
-If similar software exists, why write a new one?
 
 
 # Requirements
@@ -60,11 +51,11 @@ Runtime Structure
 Module Structure
 ## Testing
 We simulated the virtual situation as the users. And tested all the functions. 
-Strategy
+### Strategy
 Just test all functions together with different combinations. 
-Results
+### Results
 All tests are passed.
-Reflection
-Evaluation
-Lessons
-Bugs and Limitations
+### Reflection
+### Evaluation
+### Lessons
+### Bugs and Limitations
