@@ -6,11 +6,14 @@
 - rent_info (User, None if not rent)
 
 `GET /books?book_id={book_id}  `
+
 `POST /books`
 `{`
   `'title': book_title,`
 `}`
+
 `PUT /books?book_id={book_id}`
+
 `DELETE /books?book_id={book_id}  `
 `(The owner_id will be obtained from the stored logged in user in backend)`
 
