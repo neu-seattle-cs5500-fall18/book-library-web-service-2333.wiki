@@ -1,4 +1,8 @@
 This is the Home Page of the Book library Application: 
+
+Walk-throughs: 
+Once Users get into the library system, the first thing users need to do is create an account for our API. 
+Then, the user could start to borrow books and create book info. 
 ![Home Page](https://image.ibb.co/nAbyef/Screen-Shot-2018-11-13-at-4-35-43-PM.png)
 In the Home page, we have three main modules. First is book operations.  
 ![Home Page](https://image.ibb.co/btzjKf/Screen-Shot-2018-11-13-at-4-35-52-PM.png)
