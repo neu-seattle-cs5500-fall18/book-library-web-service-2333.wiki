@@ -1,5 +1,3 @@
-Requirements – This Application provided library book management system. To manage book lending or return, and users, and save all books information. 
-describe the problem and the solution that is being presented
 Design – outline the approach to the problem, show how the project is composed
 Testing – how have you tested / demonstrated that this project solves the problem 
 Reflection – evaluate the project and identify where its strengths / weaknesses lie 
@@ -55,7 +53,8 @@ Add,remove and update notes about a particular book.
 
 ## Performance
 Problem Analysis
-Design
+## Design
+
 Overview
 Runtime Structure
 Module Structure
