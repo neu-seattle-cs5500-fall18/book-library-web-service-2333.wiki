@@ -56,6 +56,9 @@ Just test all functions together with different combinations.
 ### Results
 All tests are passed.
 ### Reflection
+Reflection on any issues that your system has (known performance issues, for example)
+
 ### Evaluation
 ### Lessons
 ### Bugs and Limitations
+
