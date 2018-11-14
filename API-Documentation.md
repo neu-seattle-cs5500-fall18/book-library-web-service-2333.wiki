@@ -5,6 +5,15 @@
 - publish_year (String)
 - rent_info (User, None if not rent)
 
+GET /books?book_id={book_id}  
+POST /books
+{
+  'title': book_title,
+}
+PUT /books?book_id={book_id}
+DELETE /books?book_id={book_id}  
+(The owner_id will be obtained from the stored logged in user in backend)
+
 # User
 - id (int, unique)
 - username (String)
@@ -15,6 +24,8 @@
 - url: `\books`
   - GET: check all books in the library
   - POST: create a new book into the library
+
+GET /books?owner_id={user_id}
 
 - url: `\books\book_id`
   - GET: check the book's information
