@@ -1,4 +1,4 @@
-![](https://image.ibb.co/dJypkL/Screen-Shot-2018-11-13-at-2-)31-59-PM.png
+![](https://image.ibb.co/dJypkL/Screen-Shot-2018-11-13-at-2-31-59-PM.png)
 https://image.ibb.co/nAbyef/Screen-Shot-2018-11-13-at-4-35-43-PM.png
 https://image.ibb.co/g8ZvQL/Screen-Shot-2018-11-13-at-4-35-46-PM.png
 https://image.ibb.co/btzjKf/Screen-Shot-2018-11-13-at-4-35-52-PM.png
