@@ -15,6 +15,9 @@ Welcome to the book-library-web-service-2333 wiki!
 
 [Documentation for Students](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-2333/wiki/Students-Documentation)
 
+[Documentation for All](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-2333/wiki/All-Documentation)
+
+
 
 ## Team Members
 * Can Jiang: [jiang.ca@husky.neu.edu](jiang.ca@husky.neu.edu)
