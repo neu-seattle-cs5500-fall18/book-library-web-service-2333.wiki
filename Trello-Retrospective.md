@@ -177,3 +177,52 @@ One of the team members who does not know python will study about it.
 ### 1 or more thing you will improve this sprint
 
 - keep working, don't settle
+
+## Week 8: 11/9 - 11/16
+
+- database
+  - finish all database part testing
+  - start doing react front end part
+
+### 2 things that went well this sprint
+
+- all unit tests for database passed
+- design initial react part of the project
+
+### 2 things that did not go well this sprint
+
+- everything looks good, for now
+
+### 1 or more thing you will improve this sprint
+
+- keep working, don't settle
+
+## Week 9 & 10: 11/17 - 12/1
+
+### 2 things that went well this sprint
+
+- finish most of the front end React part and deployed it. 
+- edit api part and write wiki page and documentation.
+
+### 2 things that did not go well this sprint
+
+- everything looks good, for now
+
+### 1 or more thing you will improve this sprint
+
+- keep working, don't settle
+
+## Week 11: 12/2 - now
+
+### 2 things that went well this sprint
+
+- finish all front end React part and back end api part. 
+- have a discussion on what could be improved during this project and what we did well.
+
+### 2 things that did not go well this sprint
+
+- everything looks good, for now
+
+### 1 or more thing you will improve this sprint
+
+- keep working, don't settle
