@@ -8,7 +8,7 @@
 - [Week 6](#week-6-1026---111)
 - [Week 7](#week-7-112---118)
 - [Week 8](#week-8-119---1116)
-- [Week 9&10](#week-9&10-1117---121)
+- [Week 9-10](#week-9&10-1117---121)
 - [Week 11](#week-11-122---now)
 
 ## Week 1: 9/21 - 9/27
@@ -200,7 +200,7 @@ One of the team members who does not know python will study about it.
 
 - keep working, don't settle
 
-## Week 9 & 10: 11/17 - 12/1
+## Week 9-10: 11/17 - 12/1
 
 ### 2 things that went well this sprint
 
